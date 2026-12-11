@@ -1,0 +1,7 @@
+column,min,max,outliers
+age,18,95,487
+balance,-8019,102127,4729
+day,1,31,0
+campaign,1,63,3064
+pdays,-1,871,8257
+previous,0,275,8257
