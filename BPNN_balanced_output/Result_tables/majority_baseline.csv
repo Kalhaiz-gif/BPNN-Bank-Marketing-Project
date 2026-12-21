@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1
+Always predict no,0.8829904888299049,0.0,0.0,0.0

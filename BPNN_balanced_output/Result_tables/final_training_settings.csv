@@ -1,0 +1,2 @@
+Selected_epochs,Actual_epochs,Maximum_error,Stop_reason,Final_training_rows,Final_test_rows,Input_nodes
+200,200,0.01,epoch_limit,36169,9042,48

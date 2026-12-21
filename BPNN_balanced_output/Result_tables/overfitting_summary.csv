@@ -1,0 +1,2 @@
+Run,Minimum_loss_epoch,Minimum_validation_loss,Last_validation_loss,Training_loss_at_minimum,Last_training_loss,Possible_overfitting
+55,113,0.5869008554767065,0.622972921873826,0.5558723461914142,0.5363467613665172,True
